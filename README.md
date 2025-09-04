@@ -75,4 +75,5 @@ This project demonstrates hate speech detection in tweets using advanced NLP tec
 ## Notes
 
 - The model is trained on a highly imbalanced dataset; undersampling is used.
+
 - For best results, update the slang dictionary and
